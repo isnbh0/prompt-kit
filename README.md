@@ -1,16 +1,16 @@
 # 프롬프트 키트
 
-AI 활용 교육 세션에서 사용한 메타 프롬프트 모음입니다. ChatGPT, Gemini 등 대화형 AI에 붙여넣어 사용하세요.
+업무 맥락 정리, 프롬프트 개선, 문제 분해, 도구 기획에 사용할 수 있는 메타 프롬프트 모음입니다. ChatGPT, Gemini 등 대화형 AI에 붙여넣어 사용하세요.
 
 ## 프롬프트 목록
 
-| # | 파일 | 세션 | 용도 |
+| # | 파일 | 유형 | 용도 |
 |---|------|------|------|
-| 1 | [homework-interviewer.md](./homework-interviewer.md) | S1 과제 | AI가 인터뷰어가 되어 업무 맥락 문서를 작성 |
-| 2 | [prompt-refine-coach.md](./prompt-refine-coach.md) | S3 | 작성한 프롬프트의 품질을 개선하는 코치 |
-| 3 | [big-picture-interviewer.md](./big-picture-interviewer.md) | S4 | 복잡한 문제를 실행 가능한 하위 문제로 분해 |
-| 4 | [micro-tool-interviewer.md](./micro-tool-interviewer.md) | S4 | HTML 마이크로 도구 기획 사양서 작성 |
-| ⭐ | [interview-prompt-builder.md](./interview-prompt-builder.md) | — | 나만의 인터뷰 프롬프트를 만드는 메타 프롬프트 |
+| 1 | [homework-interviewer.md](./homework-interviewer.md) | 업무 맥락 정리 | AI가 인터뷰어가 되어 업무 맥락 문서를 작성 |
+| 2 | [prompt-refine-coach.md](./prompt-refine-coach.md) | 프롬프트 개선 | 작성한 프롬프트의 품질을 개선하는 코치 |
+| 3 | [big-picture-interviewer.md](./big-picture-interviewer.md) | 문제 분해 | 복잡한 문제를 실행 가능한 하위 문제로 분해 |
+| 4 | [micro-tool-interviewer.md](./micro-tool-interviewer.md) | 도구 기획 | HTML 마이크로 도구 기획 사양서 작성 |
+| ⭐ | [interview-prompt-builder.md](./interview-prompt-builder.md) | 메타 프롬프트 | 나만의 인터뷰 프롬프트를 만드는 메타 프롬프트 |
 
 ## ⭐ 나만의 인터뷰 프롬프트 만들기
 
